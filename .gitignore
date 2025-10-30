@@ -3,6 +3,9 @@ target/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+logs/
+
+**/dependency-reduced-pom.xml
 
 ### STS ###
 .apt_generated
@@ -12,13 +15,16 @@ target/
 .settings
 .springBeans
 .sts4-cache
+.DS_Store
 
 ### IntelliJ IDEA ###
 .idea
 *.iws
 *.iml
 *.ipr
-
+*.log
+*.hprof
+.flattened-pom.xml
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
@@ -31,3 +37,5 @@ build/
 
 ### VS Code ###
 .vscode/
+
+CLAUDE.md
