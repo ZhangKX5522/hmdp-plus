@@ -3,6 +3,7 @@ package org.javaup.dto;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
 
+import java.io.Serial;
 import java.io.Serializable;
 
 /**
@@ -17,6 +18,7 @@ import java.io.Serializable;
 @EqualsAndHashCode(callSuper = false)
 public class VoucherOrderDto implements Serializable {
 
+    @Serial
     private static final long serialVersionUID = 1L;
 
     /**
