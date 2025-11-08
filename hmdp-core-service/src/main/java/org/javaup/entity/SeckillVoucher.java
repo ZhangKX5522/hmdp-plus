@@ -35,6 +35,11 @@ public class SeckillVoucher implements Serializable {
      * 关联的优惠券的id
      */
     private Long voucherId;
+    
+    /**
+     * 初始化库存
+     */
+    private Integer initStock;
 
     /**
      * 库存
