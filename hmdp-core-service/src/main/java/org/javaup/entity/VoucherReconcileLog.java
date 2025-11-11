@@ -50,7 +50,7 @@ public class VoucherReconcileLog implements Serializable {
     /** 改变之后库存数量 */
     private Integer afterQty;
 
-    /** 追踪唯一标识（与订单关联） */
+    /** 追踪唯一标识（与redis中关联） */
     private Long traceId;
     
     /** 记录类型 -1:扣减 1:恢复 */
